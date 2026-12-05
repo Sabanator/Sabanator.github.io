@@ -1,1 +1,1 @@
-its a game where you shoot stuff have fun
+its a game where you shoot stuff. have fun
